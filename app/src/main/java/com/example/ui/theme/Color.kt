@@ -1,0 +1,75 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Dark-Slate & Indigo Organizational Intelligence Palette
+val EchoObsidian = Color(0xFF090E1A)
+val EchoSlate950 = Color(0xFF0F172A)
+val EchoSlate900 = Color(0xFF162036)
+val EchoSlate800 = Color(0xFF1E293B)
+val EchoSlate700 = Color(0xFF334155)
+val EchoSlate400 = Color(0xFF94A3B8)
+val EchoSlate200 = Color(0xFFE2E8F0)
+val EchoSlate100 = Color(0xFFF1F5F9)
+
+val EchoIndigoPrimary = Color(0xFF6366F1)
+val EchoIndigoLight = Color(0xFFA5B4FC)
+val EchoIndigoDeep = Color(0xFF312E81)
+val EchoCyanAccent = Color(0xFF22D3EE)
+val EchoCyanContainer = Color(0xFF0E3A4B)
+
+val EchoAmberAlert = Color(0xFFF59E0B)
+val EchoAmberContainer = Color(0xFF3A2506)
+val EchoAmberText = Color(0xFFFDE68A)
+
+val EchoRedConflict = Color(0xFFEF4444)
+val EchoRedContainer = Color(0xFF3F1219)
+val EchoRedText = Color(0xFFFECACA)
+
+val EchoEmeraldSuccess = Color(0xFF10B981)
+val EchoEmeraldContainer = Color(0xFF063729)
+
+// Light Split-Card Sign-In Palette
+val EchoSignInBg = Color(0xFFF3F5FA)
+val EchoSignInPurple = Color(0xFF7C4DFF)
+val EchoSignInPurpleDark = Color(0xFF6538EB)
+val EchoSignInMint = Color(0xFF34D399)
+val EchoSignInCoral = Color(0xFFEF5350)
+val EchoSignInSky = Color(0xFF3B82F6)
+val EchoSignInYellow = Color(0xFFFACC15)
+val EchoSignInInk = Color(0xFF1E293B)
+val EchoSignInMuted = Color(0xFF64748B)
+val EchoSignInTrack = Color(0xFFE9EDF5)
+val EchoSignInBorder = Color(0xFFE2E8F0)
+val EchoSignInDivider = Color(0xFFE5E7EB)
+val EchoSignInIllustrationSky = Color(0xFFEAF3FF)
+val EchoSignInIllustrationCream = Color(0xFFFEF3C7)
+val EchoSignInAvatarPink = Color(0xFFF5B7D6)
+val EchoSignInSlateStroke = Color(0xFF475569)
+val EchoSignInShieldLavender = Color(0xFFA78BFA)
+
+// Light Admin & Employee Portal Palette (matching UI mockups)
+val EchoPortalNavy = Color(0xFF14182D)
+val EchoPortalNavyPill = Color(0xFF282E4D)
+val EchoPortalSidebarBg = Color(0xFFEEF1F7)
+val EchoPortalCanvasBg = Color(0xFFF3F5FA)
+val EchoPortalMintCard = Color(0xFFA7F3D0)
+val EchoPortalMintGauge = Color(0xFF10B981)
+val EchoPortalMintTrack = Color(0xFFD1FAE5)
+val EchoPortalAmberBanner = Color(0xFFFEF3C7)
+val EchoPortalAmberBorder = Color(0xFFF59E0B)
+val EchoPortalAmberInk = Color(0xFF78350F)
+val EchoPortalInsightBg = Color(0xFFF8FAFC)
+val EchoPortalRedSoft = Color(0xFFFEE2E2)
+
+// Translucent Glassmorphism & Interactive Glow Tokens
+val EchoGlassSurfaceLight = Color(0xB8FFFFFF)
+val EchoGlassSurfaceSubtle = Color(0x8CFFFFFF)
+val EchoGlassNavyFrost = Color(0xDD14182D)
+val EchoGlassRimHighlight = Color(0xEBFFFFFF)
+val EchoGlassRimTint = Color(0x527C4DFF)
+val EchoGlowViolet = Color(0xFF7C4DFF)
+val EchoGlowMint = Color(0xFF10B981)
+val EchoGlowCyan = Color(0xFF38BDF8)
+val EchoGlassBackdropTop = Color(0xFFEEF2FF)
+val EchoGlassBackdropBottom = Color(0xFFE6FAF3)
